@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Rubik+Glitch&family=Smythe&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Rubik+Glitch&family=Smythe&display=swap');
+
+
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color:rgb(107, 126, 236);
+   
+}
+
+.heath {
+    font-family: "Caveat", cursive;
+    color: #4e3076;
+}
+
+#tremor {
+ align-items: center;
+}
+
+#status {
+    color: rgb(255, 227, 68);
+    font-family: "Rubik Glitch", system-ui;
+    text-align: center;
+}
+
+body {
+    background-color: rgb(203, 206, 255);
+}
+
+.forming {
+    border-radius: 10px;
+    width: 300px;
+    height: 300px;
+}
